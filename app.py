@@ -245,6 +245,6 @@ with tab3:
     )
     fig4.update_layout(xaxis_tickangle=-45, height=550)
     st.plotly_chart(fig4, use_container_width=True)
-    st.subheader("Top workload facilities table")
+    t.subheader("Top workload facilities table")
     st.dataframe(workload_top, use_container_width=True)
 
