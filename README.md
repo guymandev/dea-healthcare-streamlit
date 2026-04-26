@@ -2,36 +2,36 @@
 
 ## Overview
 
-This Streamlit app provides an interactive dashboard for exploring curated nursing home staffing metrics stored in Amazon Athena. It connects to Athena, loads curated views into pandas DataFrames, and presents KPI cards, charts, tables, and sidebar filters for facility- and state-level analysis. :contentReference[oaicite:0]{index=0}
+This Streamlit app provides an interactive dashboard for exploring curated nursing home staffing metrics stored in Amazon Athena. It connects to Athena, loads curated views into pandas DataFrames, and presents KPI cards, charts, tables, and sidebar filters for facility- and state-level analysis. 
 
 The dashboard focuses on three main areas:
 
 - **Facility & State Nurse Hours**
 - **Nurse Hours per Patient**
-- **Facility Workload** :contentReference[oaicite:1]{index=1}
+- **Facility Workload** 
 
 ---
 
 ## Features
 
-- Connects to **Amazon Athena** using `pyathena` and a cached Streamlit resource connection. :contentReference[oaicite:2]{index=2}
+- Connects to **Amazon Athena** using `pyathena` and a cached Streamlit resource connection. 
 - Loads curated data from the following Athena views:
   - `vw_facility_staffing_metrics_latest`
   - `vw_state_staffing_summary_latest`
-  - `vw_facility_workload_latest` :contentReference[oaicite:3]{index=3}
+  - `vw_facility_workload_latest` 
 - Uses sidebar filters for:
   - state selection
-  - facility-level detail selection. :contentReference[oaicite:4]{index=4}
+  - facility-level detail selection. 
 - Displays top-level KPI cards for:
   - total nurse hours per day
   - average nurse hours per patient
   - average residents per day
-  - facility count. :contentReference[oaicite:5]{index=5}
+  - facility count. 
 - Includes Plotly visualizations for:
   - facility nurse hours
   - state nurse hour totals
   - nurse hours per patient
-  - workload proxy rankings. :contentReference[oaicite:6]{index=6}
+  - workload proxy rankings. 
 
 ---
 
