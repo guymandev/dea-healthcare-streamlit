@@ -119,6 +119,9 @@ selected_facility = st.sidebar.selectbox(
     options=["All Facilities"] + facility_options,
     index=0,
 )
+
+st.sidebar.caption("Only affects the Facility detail table in Tab 2.")
+
 if selected_facility != "All Facilities":
     detail_df = filtered_facility_df[filtered_facility_df["provider_name"] == selected_facility].copy()
 else:
