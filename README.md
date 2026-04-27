@@ -2,7 +2,9 @@
 
 ## Overview
 
-This Streamlit app provides an interactive dashboard for exploring curated nursing home staffing metrics stored in Amazon Athena. It connects to Athena, loads curated views into pandas DataFrames, and presents KPI cards, charts, tables, and sidebar filters for facility- and state-level analysis. 
+This Streamlit app provides an interactive dashboard for exploring curated nursing home staffing metrics stored in Amazon Athena. It connects to Athena, loads curated views into pandas DataFrames, and presents KPI cards, charts, tables, and sidebar filters for facility and state-level analysis. It represents the final visualization layer of the DEA healthcare data pipeline project. (See link to repo below.)
+
+https://github.com/guymandev/dea-healthcare-project
 
 The dashboard focuses on three main areas:
 
