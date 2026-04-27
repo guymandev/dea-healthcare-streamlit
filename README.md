@@ -84,3 +84,16 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+## Screenshots
+
+![tab 1 top](image/streamlit-dashboard-1.png)
+
+![tab 1 bottom](image/streamlit-dashboard-2.png)
+
+![tab 2 top](image/streamlit-dashboard-3.png)
+
+![tab 2 bottom](image/streamlit-dashboard-4.png)
+
+![tab 3 top](image/streamlit-dashboard-5.png)
+
+![tab 3 bottom](image/streamlit-dashboard-6.png)
